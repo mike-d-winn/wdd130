@@ -1,0 +1,111 @@
+Client Report:
+-- How did you decide what content and images to use for your site plan?
+The website I designed was already a personal project I wanted to make, and I 
+adjusted the site plan to be more HTML and CSS focused, since I understand that in order to
+make the actual website a lot more advanced coding would have been necessary. I made sample
+texts to replace would would have been live articles and posts scraped from the web, and told
+my team to just find a random image of a map where it would have been interactable.
+
+-- How did you communicate with your developer? Was there any issues with communication?
+We used Microsoft Teams, and I had all the team mebers in one chat. I tried two or three times 
+throughoutt the projects length to findout how progress was going, but after I realized that no one 
+was taking initiative on the website I decided to stop wasting my time and focus on the things in 
+my life that required my attention. I beleive one of the junior devs reached out for the senior to 
+give orders and delegate, but there was nothing.
+
+-- Did your developer meet your expectations for your site?
+Yeah this question was answered in the last one. I'm sure they would have done a great job 
+if someone actually did it. I even said that if anyone was confused with the site or if 
+something in the plan was too complicated for what we have been doing in class then they could 
+ask me and I would have given them a more acheiveable vision. It just didn't happen.
+
+-- What will you do differently next time you hire a team to do a project for you?
+I think I could have done more to reach out to the senior dev. Two or three times might 
+not have been enough especially if their success is going to be my grade. There has been a 
+lot of things I have had to think about these last few weeks, and a non responsive group was 
+very low on my to do list. Whether or not that was a good or bad decision is up to whoever 
+grades this, I guess.
+
+
+Lead Developer Report:
+-- How did you manage your development team and comunicate the tasks for your junior devs?
+This one is absolutely on me. I was a horrible organizer and communicator, and I think the 
+client was the one who put everyone in the Teams chat. One of my junior devs was excellent 
+in talking to me and keeping me accountable to putting the repository together and finally
+putting the website online. I did it pretty late so it's fair that everyone would be stressed 
+for falling behind.
+
+-- How did you communicate with your client? Was there any issues?
+I reached out for the wireframe of the two secondary pages, and I never got them. I think part 
+of it was because of a delayed response on my part, so I'm not really going to be that 
+critical of my team. The client did put good ammount of content in his site plan, he just 
+only gave the wireframe for the home page, so theoretically my junior devs could have put it 
+together themselves, but making a wireframe is a bit of extra work and I don't blame them for the
+hesitancy.
+
+-- How did you handle publishing your clients site and sharing it with the client?
+A lot of the delay was on part of non-school factors, but also the fact that I am not at all 
+comfortable with Github. When I actually had the small amount of time to do school, trying to 
+figure out Github was a huge deterrent to not do the assignments in this class. With a quick 
+review of the guide a few weeks ago in this course and some asking ChatGPT I was able to get 
+the ball rolling. I then just sent the link to each username I got in the chat.
+
+-- How was your experience with managing your site with GitHub?
+I think I accidentally answered a lot of this question in the last one. But after I actually 
+manned-up and went through the process it wwas actually not as overwhelming as it was just thinking
+about having to do it, which is nice.
+
+
+Junior Developer Report:
+-- How did you communicate with your team lead? Was there any issues?
+Cathy was a great senior developer. Same issue with commincation on my part, but she did a great
+job about keeping me updated and when I actaully started on the assignment it was smooth and clean.
+She gave me a few notes on what to do to simplify my code and I did it and it was nice. She was
+a great communicator and delegator.
+
+The other group I had no clue what was going on. I sent my Github username in the first week and we
+didn't hear anything ever since. It was a similar situation as when I was client, and I should have
+been more proactive in that gorup, but like I said, a unresponsive group chat was very low on my 
+to-do list, and I really put other things in school and life on higher priority.
+
+-- Did you know what was expected of you for each site?
+Yes. For this question I will just answer for Cathy's leadership, since you already know about the second
+one. She was great at giving the steps I had to make to catch up, and she was clear and direct.
+When I completed those steps I returned and reported, and she gave me new steps to simplify and 
+return and report again. It was a pleasant experience.
+
+-- Were you able to contribute to your sites?
+The first one, yes, and the second one, not really. I probable could have, but the seior dev was MIA,
+and I don't want to saound like a broken record, but I wasn't trying to respond to unresponsiveness.
+I understand that if Cathy treated me the same way then my teamwork would have been a disaster as well, so I
+could be wrong in my lack of proactive communication. However, with Cathy I reached out to her when my
+other priorities were sorted out and I could finally feel like I could work on my school without 
+being overwhelmed by other things. In the end it's the grader that chooses if it was a good idea, and I'm
+not trying to make you lean one way or the other, either.
+
+-- Did you run into any issues with GitHub and adding your changes to the sites?
+Actually, no. Github worked smoothly, and I got the hang of committing and pushing very quickly. It was a smooth
+process.
+
+General Report:
+-- What was the most challenging part of this project for you? Were you able to overcome it?
+The most challenging part was the communication. I was a very bad communicator at the start. 
+Most of that was partly for external reasons that I didn't have control over, and I had to choose which
+priorities in my life would prevail. At the end I got the hang of it.
+
+-- What did you enjoy most about this project?
+I enjoyed the kind of puzzle that it was to have to figure out how to make the 
+content on the page look like how the clients wanted their website to look like. It's
+why I like coding. It's a puzzle you make yourself.
+
+-- What would you do differently if you could do the project again?
+Like I said in my previous responses, proactivity is probably the number one. Maybe if I 
+annoyed my teamates a little more they would have gotten to work. You never know. For the assignments
+that went relatively smoothly I feel like I should have been more on the ball to begin with. Three out of
+my four groups I ended being able to do what the project asked of me, so that is good.
+
+-- Do you feel more confident in working on real-world projects after this experience? Explain.
+Maybe a little, since I know the do's and don't's of remote teamwork. I was overwhelmed by the amount 
+gorups I was responsible for and by the unfamiliar software that was used, but I was just eating the
+elephant whole and not going bit by bit. When I actually started to get things done, it was simple
+and smooth.
