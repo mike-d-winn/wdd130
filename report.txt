@@ -55,6 +55,8 @@ I think I accidentally answered a lot of this question in the last one. But afte
 manned-up and went through the process it wwas actually not as overwhelming as it was just thinking
 about having to do it, which is nice.
 
+----------- SITE: https://mike-d-winn.github.io/ColoradoAvalancheLegacy/ -----------
+
 
 Junior Developer Report:
 -- How did you communicate with your team lead? Was there any issues?
@@ -86,6 +88,8 @@ not trying to make you lean one way or the other, either.
 -- Did you run into any issues with GitHub and adding your changes to the sites?
 Actually, no. Github worked smoothly, and I got the hang of committing and pushing very quickly. It was a smooth
 process.
+
+----------- SITE: https://weepingcamel08.github.io/wdd130-wheatley/ -----------
 
 General Report:
 -- What was the most challenging part of this project for you? Were you able to overcome it?
